@@ -31,7 +31,7 @@ An end-to-end data analytics and business intelligence project built with **Pyth
 ## 🛠️ Required Libraries & Tools
 
 - **Python 3.10+**
-- **Libraries:** `pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`, `streamlit`, `streamlit-option-menu`, `sqlalchemy`, `pymysql`, `cryptography`
+- **Libraries:** `pandas`, `numpy`, `matplotlib`, `seaborn`, `plotly`, `streamlit`, `streamlit-option-menu`, `sqlalchemy`, `pymysql`
 - **Database:** MySQL Server 8.0+
 - **BI Tool:** Microsoft Power BI Desktop
 
